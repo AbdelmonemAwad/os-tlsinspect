@@ -1,0 +1,6 @@
+{
+  "contract": 1,
+  "plugin": "os-tlsinspect",
+  "scanned": "26.7.10",
+  "notes": "No code yet, so nothing of OPNsense's is relied on. os-xgs-npu's tools/contract-scan.py writes its entries, read by hand, in the change that brings the first source."
+}
