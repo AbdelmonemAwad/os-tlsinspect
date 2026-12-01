@@ -15,3 +15,7 @@ CONTRIBUTING.md export-ignore
 SECURITY.md export-ignore
 tools/ export-ignore
 /README.md export-ignore
+
+# contract.json says what the plugin relies on in OPNsense, for os-xgs-npu's plugin-contract check;
+# nothing on an appliance reads it.
+/contract.json export-ignore
